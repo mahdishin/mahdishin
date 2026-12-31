@@ -20,7 +20,8 @@
 - 🛠️ Enjoy building real-world applications and useful tools.
 - 📚 Always learning and improving my engineering skills.
 
-ززر
+---
+
 ### 🔨 What I'm Working On
 
 - 🎯 **Multitasking & Focus Management** — Improving my ability to manage multiple projects and responsibilities simultaneously.
